@@ -3,4 +3,4 @@ def calculate_tax(amount: float) -> float:
 
 
 def format_invoice_line(item: str, amount: float) -> str:
-    return f'{item}: {amount}'
+    return f'{item} -> ${amount:,.2f}'
